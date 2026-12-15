@@ -758,7 +758,7 @@
     /* ── COMMAND TABLE ── */
     const SECTIONS = ['home', 'work', 'skills', 'artifacts', 'projects', 'contact'];
     const SECTION_BLURB = {
-        home:      "building scalable autonomous agents. senior engineer · 6+ years across the stack · elixir, ruby, javascript, postgres, MCP.",
+        home:      "building scalable autonomous agents. senior engineer · 7+ years across the stack · elixir, ruby, javascript, postgres, MCP.",
         work:      "14 entries · sakha (2019-2022) → scripbox (2022→present). 8 prod databases · Echo agent platform triages 200+ errors/day across 9 sentry channels · 5,979 KB entries classified · mcp-server-graylog v2.0.1 in anthropic catalog · memory MCP (96.5% token cut · 94%+ dedup) · scripbox AI hackathon finalist (54 submissions · `demo` to view) · 12 NIM models benchmarked.",
         skills:    "elixir 88% · ruby 78% · javascript 72% · postgres 80% · mcp 74% (R+) · python 22% (learning) · ai-ml 18% (learning).",
         artifacts: "3 highlighted: mcp-server-graylog (anthropic catalog, PR #2913), AI agent automation platform (7 channels, 5+ services), memory MCP server (elixir, 94%+ duplicate detection).",
@@ -1265,7 +1265,7 @@ ${bot}
        pranav [--available] [--remote] [--bangalore] [--mcp]
 
 <span class="hl">DESCRIPTION</span>
-       Pranav Jagadish is a senior software engineer with 6+ years
+       Pranav Jagadish is a senior software engineer with 7+ years
        across the stack. Currently building autonomous AI agents that
        perform multi-service root cause analysis on production
        incidents — orchestrating Sentry, Graylog, Asana, GitLab, and
