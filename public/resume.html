@@ -348,9 +348,10 @@ code {
         <li>Built <strong>Helixa</strong> — an AI assistant for Scripbox relationship managers, delivered as an MCP server inside Claude (Python · FastAPI · ClickHouse · Claude Agent SDK). <strong>30+ tools</strong> covering client 360, merged holdings, CAS statement parsing, investment proposals and meeting prep, with Google SSO and role-based access. <strong>4,000+ automated tests</strong>.</li>
         <li>Engineered Helixa's <strong>agent harness</strong>: tool loop with turn and time limits, draft-only tool allowlist, access tokens revoked after each run, and a non-AI fallback.</li>
         <li>Put <strong>Claude Code agents in CI</strong>: read-only AI review on every merge request, and an edit-only security-fix agent that must pass lint and tests before opening an MR for human review.</li>
+        <li>Sandboxed Claude Code with <strong>nono</strong>: network allowlist, file limits, per-command policies.</li>
         <li>Co-built the <strong>Ask Scripbox</strong> agent backend in Elixir / Phoenix — a tool-calling LLM loop over customer portfolio and plan data, with parallel tools, crash isolation and cost telemetry.</li>
         <li>Integrated the <strong>CAMS KRA</strong> KYC provider and <strong>NSDL PAN</strong> validation into customer onboarding.</li>
-        <li>Rolled out a <strong>Squid forward proxy</strong> to secure outbound traffic: per-app domain allowlists, routing in the shared Elixir HTTP client, Kubernetes network policies, and secrets encrypted with <strong>SOPS</strong>.</li>
+        <li>Co-built a <strong>Squid forward proxy</strong> setup to secure outbound traffic: per-app allowlists, Elixir HTTP client routing, network policies and <strong>SOPS</strong>-encrypted secrets.</li>
         <li>Designed and shipped <strong>Echo</strong> — an autonomous AI agent platform triaging <strong>200+ production errors daily</strong> across <strong>9 Sentry channels</strong> and <strong>5 services</strong> (Sentry · Graylog · Asana · GitLab · Metabase). Reduced incident triage from 15–30 min/error to fully automated. Containerized via Podman for workload isolation. <strong>Shortlisted from 54 submissions</strong> at Scripbox AI Hackathon 2026.</li>
         <li>Built and published <strong>mcp-server-graylog</strong> — added to the Model Context Protocol community servers list (<strong>PR #2913</strong>, 2025-10-27). Now v2.4.1: 8 tools enabling AI agents to query production logs via natural-language Lucene translation. npm · MIT.</li>
         <li>Built <strong>Memory MCP server</strong> in Elixir + PostgreSQL with trigram similarity search. <strong>96.5% workflow token reduction</strong>. <strong>94%+ duplicate-detection accuracy</strong> across automated triage pipeline.</li>
@@ -425,7 +426,7 @@ code {
 <div class="skills-row"><span class="skills-key">Stores</span><span>PostgreSQL (pg_trgm · GIN indexes · trigram search) · ClickHouse · Redshift · Elasticsearch · Redis · ChromaDB</span></div>
 <div class="skills-row"><span class="skills-key">AI / MCP</span><span>Model Context Protocol · Claude API · Claude Agent SDK · OpenRouter · Ollama (local inference) · NVIDIA NIM · vector embeddings · prompt engineering</span></div>
 <div class="skills-row"><span class="skills-key">Agents</span><span>Harness design · tool loops · guardrails · Claude Code (hooks · skills · subagents)</span></div>
-<div class="skills-row"><span class="skills-key">Infra</span><span>GitLab CI/CD · GitHub Actions · Podman · Docker · Cloudflare Workers · Helm · Kubernetes · Squid · SOPS</span></div>
+<div class="skills-row"><span class="skills-key">Infra</span><span>GitLab CI/CD · GitHub Actions · Podman · Docker · Cloudflare Workers · Helm · Kubernetes · Squid · SOPS · nono</span></div>
 <div class="skills-row"><span class="skills-key">Observability</span><span>Sentry · Graylog · Metabase · Linear · Asana</span></div>
 
 <h2>Education</h2>
