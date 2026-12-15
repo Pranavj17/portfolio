@@ -261,6 +261,8 @@ code {
     font-size: 9pt;
 }
 
+.artifacts a, .artifacts a code { color: #b8552d; text-decoration: none; }
+
 /* ── skills 2-column ── */
 .skills-row {
     display: grid;
@@ -334,7 +336,7 @@ code {
 </header>
 
 <h2>Summary</h2>
-<p>Senior software engineer with 7+ years across the stack. Currently building AI assistants for wealth management and autonomous agent platforms for production incident triage. Specializes in Elixir / OTP, Python, Model Context Protocol servers, distributed systems, and PostgreSQL. Author of <strong>mcp-server-graylog</strong>, listed in the MCP community servers list.</p>
+<p>Senior software engineer with 7+ years across the stack. Currently building AI assistants for wealth management and autonomous agent platforms for production incident triage. Specializes in Elixir / OTP, Python, Model Context Protocol servers, distributed systems, and PostgreSQL. Author of <strong>mcp-server-graylog</strong>, an open-source MCP server published on npm.</p>
 
 <h2>Experience</h2>
 
@@ -352,16 +354,16 @@ code {
         <li>Co-built the <strong>Ask Scripbox</strong> agent backend in Elixir / Phoenix — a tool-calling LLM loop over customer portfolio and plan data, with parallel tools, crash isolation and cost telemetry.</li>
         <li>Integrated the <strong>CAMS KRA</strong> KYC provider and <strong>NSDL PAN</strong> validation into customer onboarding.</li>
         <li>Co-built a <strong>Squid forward proxy</strong> setup to secure outbound traffic: per-app allowlists, Elixir HTTP client routing, network policies and <strong>SOPS</strong>-encrypted secrets.</li>
-        <li>Designed and shipped <strong>Echo</strong> — an autonomous AI agent platform triaging <strong>200+ production errors daily</strong> across <strong>9 Sentry channels</strong> and <strong>5 services</strong> (Sentry · Graylog · Asana · GitLab · Metabase). Reduced incident triage from 15–30 min/error to fully automated. Containerized via Podman for workload isolation. <strong>Shortlisted from 54 submissions</strong> at Scripbox AI Hackathon 2026.</li>
+        <li>Designed and shipped <strong>Echo</strong> — an autonomous AI agent platform that triaged <strong>200+ production errors daily</strong> across <strong>9 Sentry channels</strong> and <strong>5 services</strong> (Sentry · Graylog · Asana · GitLab · Metabase). Reduced incident triage from 15–30 min/error to fully automated. Containerized via Podman for workload isolation. <strong>Shortlisted from 54 submissions</strong> at Scripbox AI Hackathon 2026.</li>
         <li>Built and published <strong>mcp-server-graylog</strong> — added to the Model Context Protocol community servers list (<strong>PR #2913</strong>, 2025-10-27). Now v2.4.1: 8 tools enabling AI agents to query production logs via natural-language Lucene translation. npm · MIT.</li>
-        <li>Built <strong>Memory MCP server</strong> in Elixir + PostgreSQL with trigram similarity search. <strong>96.5% workflow token reduction</strong>. <strong>94%+ duplicate-detection accuracy</strong> across automated triage pipeline.</li>
-        <li>Automated bug triage: <strong>5,979 KB entries</strong> semantically classified across <strong>15 services</strong>. Auto-routing maps <strong>29 ticket types → 18 owners</strong>. Anti-hallucination guardrails reduced triager failure rate from 37.5%.</li>
+        <li>Built <strong>Memory MCP server</strong> in Elixir + PostgreSQL with trigram similarity search. <strong>96.5% workflow token reduction</strong>, plus duplicate-ticket detection for triage.</li>
+        <li>Automated bug triage: <strong>5,979 KB entries</strong> semantically classified across <strong>15 services</strong>. Auto-routing maps <strong>29 ticket types → 18 owners</strong>. Added anti-hallucination guardrails after measuring a 37.5% triager failure rate.</li>
         <li>Shipped Phoenix LiveView admin tool with RBAC, Sentry + Graylog integration. <strong>MTTR -45%</strong>.</li>
         <li>PostgreSQL query optimization: <strong>2.5s → 80ms</strong> (96% reduction) on user-facing reads.</li>
         <li>ETS + in-memory caching layer: <strong>API latency -60%</strong>, <strong>throughput 3×</strong> on hot paths.</li>
         <li>Increased test coverage <strong>45% → 85%</strong>; reduced prod bug rate by <strong>70%</strong> via ExUnit + integration suite.</li>
         <li>Zero-downtime CI/CD for Elixir umbrella applications: <strong>-40% deploy time</strong>.</li>
-        <li>Benchmarked <strong>12 NVIDIA NIM models × 4 production scenarios</strong> (sentry analysis · ticket classification · code fix · multi-tool Q&amp;A). Published Medium deep-dive (~3,500 words).</li>
+        <li>Benchmarked <strong>21 NVIDIA NIM models</strong> on real production AI-SRE workloads and published the results.</li>
         <li>Mentored team on Elixir best practices, OTP supervision patterns, and AI agent system design.</li>
     </ul>
 </div>
@@ -381,22 +383,22 @@ code {
 <h2>Open Source &amp; Recognition</h2>
 <div class="artifacts">
     <div class="item">
-        <div class="item-head">mcp-server-graylog <span class="muted">— MCP community servers list</span></div>
-        <div class="item-meta">v2.4.1 · 8 tools · npm · MIT · listed 2025-10-27 (PR #2913) · <code>github.com/Pranavj17/mcp-server-graylog</code></div>
+        <div class="item-head">mcp-server-graylog <span class="muted">— Open source</span></div>
+        <div class="item-meta">v2.4.1 · 8 tools · npm · MIT · <a href="https://github.com/Pranavj17/mcp-server-graylog"><code>github.com/Pranavj17/mcp-server-graylog</code></a></div>
         <div class="item-desc">MCP server for Graylog log aggregation. Enables AI systems to query and correlate production logs across distributed services in natural language.</div>
     </div>
     <div class="item">
-        <div class="item-head">Echo · AI Agent Automation Platform <span class="muted">— Live Production System (Scripbox)</span></div>
+        <div class="item-head">Echo · AI Agent Automation Platform <span class="muted">— Built at Scripbox</span></div>
         <div class="item-meta">9 Sentry channels · 5 services · 5,979 KB entries · 200+ errors triaged daily · 8 OpenClaw skills</div>
-        <div class="item-desc">Demo: <code>pranavj17.github.io/echo-demo-v2</code></div>
+        <div class="item-desc">Demo: <a href="https://pranavj17.github.io/echo-demo-v2"><code>pranavj17.github.io/echo-demo-v2</code></a></div>
     </div>
     <div class="item">
         <div class="item-head">Memory MCP Server <span class="muted">— Elixir · PostgreSQL</span></div>
-        <div class="item-meta">Trigram similarity search · workflow orchestration · 96.5% token reduction · 94%+ dedup accuracy</div>
+        <div class="item-meta">Trigram similarity search · workflow orchestration · 96.5% token reduction · duplicate-ticket detection</div>
     </div>
     <div class="item">
         <div class="item-head">superpowers-gates <span class="muted">— Claude Code harness · Open source</span></div>
-        <div class="item-meta"><code>github.com/Pranavj17/superpowers-gates</code> · YAML permission and safety gates · 6 hook events</div>
+        <div class="item-meta"><a href="https://github.com/Pranavj17/superpowers-gates"><code>github.com/Pranavj17/superpowers-gates</code></a> · YAML permission and safety gates · 6 hook events</div>
     </div>
     <div class="item">
         <div class="item-head">harness-telemetry <span class="muted">— Agent observability · Personal project · Python</span></div>
@@ -404,16 +406,16 @@ code {
     </div>
     <div class="item">
         <div class="item-head">dwim <span class="muted">— Terminal agent · Open source · Python</span></div>
-        <div class="item-meta"><code>github.com/Pranavj17/dwim</code> · plan → approve → confined execute · resumable sessions · local RAG</div>
+        <div class="item-meta"><a href="https://github.com/Pranavj17/dwim"><code>github.com/Pranavj17/dwim</code></a> · plan → approve → confined execute · resumable sessions · local RAG</div>
     </div>
     <div class="item">
         <div class="item-head">Teaching the Statusline to Think <span class="muted">— Case study · 2026-05</span></div>
         <div class="item-meta">12-chip Claude Code statusline · 2 AI-driven (Claude haiku via opportunistic refresh) · 2 remote-sourced over ssh + ed25519 · cross-signal slot · greeter · triage queue · bash</div>
-        <div class="item-desc">Long-form essay on AI-driven UI for terminals: <a href="/statusline.html" target="_blank" rel="noopener">pranavjagadish.com/statusline.html</a></div>
+        <div class="item-desc">Long-form essay on AI-driven UI for terminals: <a href="https://pranavjagadish.com/statusline.html" target="_blank" rel="noopener">pranavjagadish.com/statusline.html</a></div>
     </div>
     <div class="item">
         <div class="item-head">Form Builder DSL <span class="muted">— Open source · Elixir</span></div>
-        <div class="item-meta"><code>github.com/Pranavj17/form_builder_dsl</code> · Compile-time validated structured form definitions</div>
+        <div class="item-meta"><a href="https://github.com/Pranavj17/form_builder_dsl"><code>github.com/Pranavj17/form_builder_dsl</code></a> · Compile-time validated structured form definitions</div>
     </div>
     <div class="item">
         <div class="item-head">Scripbox AI Hackathon 2026 <span class="muted">— Finalist</span></div>

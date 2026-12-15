@@ -1177,12 +1177,12 @@ Phone: +91 8123310664
         },
         resume() {
             print('opening resume...', 'ok');
-            print('  → <a href="/resume.pdf" target="_blank" rel="noopener">resume.pdf</a>  <span class="muted">2 pages · 95KB · IBM Plex Mono</span>', 'muted');
+            print('  → <a href="/resume.pdf?v=20261215-2" target="_blank" rel="noopener">resume.pdf</a>  <span class="muted">2 pages · 88KB · IBM Plex Mono</span>', 'muted');
             print('  → <a href="/resume.html" target="_blank" rel="noopener">resume.html</a> <span class="muted">web-readable version</span>', 'muted');
             // trigger download in a new tab
             try {
                 const a = document.createElement('a');
-                a.href = '/resume.pdf';
+                a.href = '/resume.pdf?v=20261215-2';
                 a.target = '_blank';
                 a.rel = 'noopener';
                 a.download = 'Pranav_Jagadish_Resume.pdf';
